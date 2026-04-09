@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/Sofia/.gemini/antigravity/scratch/nuxt-cart-app/node_modules/@nuxt/vite-builder/dist/vite-node-runner.mjs"

@@ -1,0 +1,129 @@
+:root {
+  --color-primary: #0069B4;
+  --color-text-main: #1F2432;
+  --color-text-secondary: #797B86;
+  --color-bg-light: #F6F8FA;
+  --color-border: #E5EAF1;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-accent: #0069B4;
+  --color-hover: #005691;
+  --font-family-main: 'Lato', sans-serif;
+  --font-family-alt: 'Roboto', sans-serif;
+  --max-width: 1280px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-main);
+  color: var(--color-text-main);
+  background-color: var(--color-white);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Typography Utility */
+.text-bold { font-weight: 700; }
+.text-secondary { color: var(--color-text-secondary); }
+
+/* BEM Base */
+.page-cart {
+  padding-top: 40px;
+  padding-bottom: 100px;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.breadcrumbs__item {
+  color: var(--color-text-main);
+}
+
+.breadcrumbs__item--current {
+  color: var(--color-text-secondary);
+}
+
+.page-cart__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+}
+
+.page-cart__title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.page-cart__title {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.page-cart__count {
+  font-size: 18px;
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-alt);
+}
+
+.page-cart__clear {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.2s;
+}
+
+.page-cart__clear:hover {
+  color: var(--color-text-main);
+}
+
+.cart-layout {
+  display: flex;
+  gap: 55px;
+  align-items: flex-start;
+}
+
+.cart-layout__main {
+  flex: 1;
+}
+
+.cart-layout__sidebar {
+  width: 425px;
+  background: var(--color-bg-light);
+  border-radius: 4px;
+  padding: 30px;
+}
