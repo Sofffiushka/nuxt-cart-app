@@ -1,9 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Roboto:wght@400;500;700&display=swap');
+
 :root {
   --color-primary: #0069B4;
   --color-text-main: #1F2432;
   --color-text-secondary: #797B86;
   --color-bg-light: #F6F8FA;
-  --color-border: #E5EAF1;
+  --color-border: #E5E7EB;
   --color-white: #FFFFFF;
   --color-black: #000000;
   --color-accent: #0069B4;
@@ -122,7 +124,7 @@ button {
 }
 
 .cart-layout__sidebar {
-  width: 425px;
+  width: 360px;
   background: var(--color-bg-light);
   border-radius: 4px;
   padding: 30px;

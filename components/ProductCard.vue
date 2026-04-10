@@ -6,16 +6,28 @@
     <div class="product-card__content">
       <h4 class="product-card__title">{{ product.name }}</h4>
       <div class="product-card__description">
-        {{ product.description || 'Вытяжка для кухни с мощным мотором и низким уровнем шума' }}
+        {{ product.description || 'Многофункциональное вытяжное устройство для жилых помещений' }}
       </div>
-      <div class="product-card__price-range">{{ product.priceRange }}</div>
-      <div class="product-card__price-usd text-secondary">{{ product.priceUSD }}</div>
-      <button class="product-card__btn btn btn--primary">Подробнее</button>
+      <div class="product-card__price">
+        <div class="product-card__price-range">{{ product.priceRange }}</div>
+        <div class="product-card__price-usd">{{ product.priceUSD }}</div>
+      </div>
+      <button 
+        type="button"
+        @click="cart.addItem(product)"
+        class="product-card__btn"
+      >
+        Подробнее
+      </button>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useCartStore } from '~/stores/cart'
+
+const cart = useCartStore()
+
 const props = defineProps<{
   product: {
     id: number
@@ -39,10 +51,11 @@ const props = defineProps<{
 }
 
 .product-card__image {
-  margin-bottom: 25px;
+  margin-bottom: 5px;
   display: flex;
   justify-content: center;
-  height: 200px;
+  height: 245px;
+  padding: 10px;
 }
 
 .product-card__image img {
@@ -51,32 +64,63 @@ const props = defineProps<{
   object-fit: contain;
 }
 
+.product-card__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
 .product-card__title {
   font-size: 22px;
   font-weight: 700;
   margin-bottom: 10px;
+  color: var(--color-text-main);
 }
 
 .product-card__description {
   font-size: 14px;
+  line-height: 1.45;
   color: var(--color-text-main);
-  margin-bottom: 40px;
-  line-height: 1.4;
+  margin-bottom: 30px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-card__price {
+  margin-bottom: 20px;
 }
 
 .product-card__price-range {
-  font-size: 18px;
+  font-size: 22px;
   font-weight: 700;
-  margin-bottom: 5px;
+  margin-bottom: 3px;
+  font-family: var(--font-family-alt);
+  color: var(--color-text-main);
+  letter-spacing: -0.02em;
 }
 
 .product-card__price-usd {
-  font-size: 14px;
-  margin-bottom: 30px;
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-alt);
 }
 
 .product-card__btn {
   width: 100%;
+  padding: 14px;
+  border-radius: 4px;
+  background: var(--color-primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
   margin-top: auto;
+  transition: background 0.2s;
+}
+
+.product-card__btn:hover {
+  background: var(--color-hover);
 }
 </style>
