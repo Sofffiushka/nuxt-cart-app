@@ -14,11 +14,7 @@
       </div>
       
       <div class="installation__icon">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M14.5 2C13.5 1 12 1 11 2L2 11C1 12 1 13.5 2 14.5L5.5 18L18 5.5L14.5 2Z" stroke="#0069B4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M15 5L12 8" stroke="#0069B4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="7" cy="13" r="1" fill="#0069B4"/>
-        </svg>
+        <img src="/icons/tools.svg" alt="" width="20" height="20">
       </div>
       
       <div class="installation__content">
