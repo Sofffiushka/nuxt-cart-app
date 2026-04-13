@@ -39,7 +39,7 @@ const cart = useCartStore()
 .installation {
   background: var(--color-bg-light);
   border-radius: 4px;
-  padding: 24px 28px;
+  padding: 17px 28px;
   margin-top: 25px;
 }
 

@@ -45,10 +45,14 @@ export const useCartStore = defineStore('cart', () => {
   const installationEnabled = ref(false)
   
   const recentlyViewed = ref([
-    { id: 4, name: 'BXC', priceRange: '6 848 \u20BD - 56 584 \u20BD', priceUSD: '77.60 \u20AC - 643.86 \u20AC', image: '/images/slider-2.png' },
-    { id: 5, name: 'G2H', priceRange: '6 848 \u20BD - 56 584 \u20BD', priceUSD: '77.60 \u20AC - 643.86 \u20AC', image: '/images/slider-1.png' },
-    { id: 6, name: 'GHN', priceRange: '6 848 \u20BD - 56 584 \u20BD', priceUSD: '77.60 \u20AC - 643.86 \u20AC', image: '/images/slider-3.png' },
-    { id: 7, name: 'TDA', priceRange: '6 848 \u20BD - 56 584 \u20BD', priceUSD: '77.60 \u20AC - 643.86 \u20AC', image: '/images/slider-4.png' }
+    { id: 4, name: 'BXC', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-2.png' },
+    { id: 5, name: 'G2H', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-1.png' },
+    { id: 6, name: 'GHN', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-3.png' },
+    { id: 7, name: 'TDA', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-4.png' },
+    { id: 8, name: 'VBP', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-1.png' },
+    { id: 9, name: 'VXC', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-2.png' },
+    { id: 10, name: 'DXA', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-3.png' },
+    { id: 11, name: 'GHN-2', priceRange: '6 848 ₽ - 56 584 ₽', priceUSD: '77.60 € - 643.86 €', image: '/images/slider-4.png' }
   ])
 
   const totalItems = computed(() => items.value.reduce((sum, item) => sum + item.quantity, 0))

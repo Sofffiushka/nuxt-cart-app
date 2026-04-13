@@ -136,7 +136,7 @@ const handleRemoveItem = (id: number) => {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  position: relative;
 }
 
 .cart-item__counter {
@@ -170,6 +170,13 @@ const handleRemoveItem = (id: number) => {
   font-family: var(--font-family-alt);
   background: var(--color-bg-light);
   border-radius: 4px;
+}
+
+.cart-item__price-info {
+  position: absolute;
+  top: 100%;
+  margin-top: 8px;
+  white-space: nowrap;
 }
 
 .cart-item__unit-price {
